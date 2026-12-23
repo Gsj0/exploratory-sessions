@@ -1,0 +1,50 @@
+{
+  "description": "The product areas a session can cover, with the risk level used to weight the debrief.",
+  "areas": [
+    {
+      "id": "catalog",
+      "name": "Catalogue and product pages",
+      "risk": "medium"
+    },
+    {
+      "id": "search",
+      "name": "Search and filters",
+      "risk": "medium"
+    },
+    {
+      "id": "cart",
+      "name": "Cart",
+      "risk": "high"
+    },
+    {
+      "id": "checkout",
+      "name": "Checkout",
+      "risk": "high"
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "risk": "high"
+    },
+    {
+      "id": "account",
+      "name": "Account and login",
+      "risk": "high"
+    },
+    {
+      "id": "shipping",
+      "name": "Shipping options",
+      "risk": "medium"
+    },
+    {
+      "id": "notifications",
+      "name": "Emails and notifications",
+      "risk": "low"
+    },
+    {
+      "id": "admin",
+      "name": "Admin order view",
+      "risk": "medium"
+    }
+  ]
+}
