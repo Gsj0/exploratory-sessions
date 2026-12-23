@@ -1,0 +1,26 @@
+{
+  "id": "S1",
+  "charter": "Explore the cart with two tabs open and a slow connection",
+  "charterType": "interruption",
+  "timebox": 90,
+  "time": {
+    "setup": 10,
+    "testing": 62,
+    "investigation": 18
+  },
+  "areas": [
+    "cart",
+    "catalog"
+  ],
+  "findings": [
+    {
+      "title": "Second tab overwrites the first tab's cart",
+      "severity": "S2",
+      "evidence": "screen recording tab-conflict.mp4"
+    }
+  ],
+  "notes": "Added an item in tab A, added a different item in tab B, returned to A: A showed B's cart.",
+  "notCovered": [
+    "Removing the last item while offline"
+  ]
+}
