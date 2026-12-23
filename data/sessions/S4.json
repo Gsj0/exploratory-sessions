@@ -1,0 +1,19 @@
+{
+  "id": "S4",
+  "charter": "Explore the checkout happy path on desktop",
+  "charterType": "happy-path",
+  "timebox": 60,
+  "time": {
+    "setup": 4,
+    "testing": 52,
+    "investigation": 4
+  },
+  "areas": [
+    "checkout"
+  ],
+  "findings": [],
+  "notes": "Same flow on desktop Chrome. Same result.",
+  "notCovered": [
+    "Everything except a card payment"
+  ]
+}
