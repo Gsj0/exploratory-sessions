@@ -1,0 +1,27 @@
+{
+  "id": "S2",
+  "charter": "Explore checkout with a declined card and a retry",
+  "charterType": "error-handling",
+  "timebox": 90,
+  "time": {
+    "setup": 8,
+    "testing": 70,
+    "investigation": 12
+  },
+  "areas": [
+    "checkout",
+    "payments"
+  ],
+  "findings": [
+    {
+      "title": "Retry after a decline keeps the old payment intent",
+      "severity": "S1",
+      "evidence": "request log 21-12 14:32"
+    }
+  ],
+  "notes": "After a decline the retry posted the same intent id, so the second attempt failed with the first card's error.",
+  "notCovered": [
+    "3-D Secure path",
+    "Refunds"
+  ]
+}
