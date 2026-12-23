@@ -1,0 +1,19 @@
+{
+  "id": "S6",
+  "charter": "Explore login with an expired session and a password reset in another tab",
+  "charterType": "interruption",
+  "timebox": 75,
+  "time": {
+    "setup": 7,
+    "testing": 55,
+    "investigation": 13
+  },
+  "areas": [
+    "account"
+  ],
+  "findings": [],
+  "notes": "Reset in tab B did not invalidate tab A's session, which is the behaviour the spec asks for.",
+  "notCovered": [
+    "Lockout after repeated failures"
+  ]
+}
