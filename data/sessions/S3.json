@@ -1,0 +1,21 @@
+{
+  "id": "S3",
+  "charter": "Explore checkout happy path on a phone",
+  "charterType": "happy-path",
+  "timebox": 60,
+  "time": {
+    "setup": 5,
+    "testing": 50,
+    "investigation": 5
+  },
+  "areas": [
+    "checkout",
+    "cart"
+  ],
+  "findings": [],
+  "notes": "One order placed end to end on an iPhone 12 profile. Nothing surprising.",
+  "notCovered": [
+    "Anything other than a card payment",
+    "Address validation"
+  ]
+}
