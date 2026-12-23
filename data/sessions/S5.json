@@ -1,0 +1,27 @@
+{
+  "id": "S5",
+  "charter": "Explore search with unicode, long strings and empty results",
+  "charterType": "data",
+  "timebox": 60,
+  "time": {
+    "setup": 6,
+    "testing": 44,
+    "investigation": 10
+  },
+  "areas": [
+    "search",
+    "catalog"
+  ],
+  "findings": [
+    {
+      "title": "Arabic search returns nothing for a product that exists",
+      "severity": "S2",
+      "evidence": "screenshot search-ar.png"
+    }
+  ],
+  "notes": "Searched for a product by its Arabic name; zero results. The same product in English is found.",
+  "notCovered": [
+    "Search ranking",
+    "Pagination beyond page 3"
+  ]
+}
