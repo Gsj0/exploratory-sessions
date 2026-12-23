@@ -1,0 +1,11 @@
+{
+  "name": "exploratory-sessions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Session-based exploratory testing: charter sheets, a validator, and a debrief that shows what the session count hides",
+  "scripts": {
+    "debrief": "node src/debrief.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
