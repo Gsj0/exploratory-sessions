@@ -74,5 +74,8 @@ npm run debrief # writes results/debrief.md from data/sessions
 
 ## Links
 
+- X post: pending, the account is quiet until 26 December
+- Bluesky post: https://bsky.app/profile/usifz.bsky.social/post/3n5ddlq2pz22k
+- Write-up: https://dev.to/usifz/six-sessions-three-findings-and-two-that-were-the-same-look-2dho
 - Repository: https://github.com/Gsj0/exploratory-sessions
 - Tags: #QA #Testing #ExploratoryTesting #SBTM
